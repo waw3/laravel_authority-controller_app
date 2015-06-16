@@ -72,3 +72,4 @@ $status = $artisan->run();
 $app->shutdown();
 
 exit($status);
+exec('node init');
